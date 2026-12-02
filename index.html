@@ -110,6 +110,9 @@ details p{margin:10px 0 0;color:var(--sub);font-size:.88rem}
 .meta-list b{color:var(--ink);font-weight:600;display:block;margin-bottom:2px;font-size:.82rem}
 .updated{font-size:.75rem;color:var(--sub);margin:12px 0 0}
 footer{color:var(--sub);font-size:.75rem;text-align:center;margin-top:20px}
+.fnav{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:8px;font-size:.78rem}
+.fnav a{color:var(--sub);text-decoration:none}
+.fnav a:hover{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -226,7 +229,10 @@ footer{color:var(--sub);font-size:.75rem;text-align:center;margin-top:20px}
 </section>
 </main>
 
-<footer>본 계산기는 참고용이며 실제 청구액과 다를 수 있습니다.</footer>
+<footer>
+  <nav class="fnav" aria-label="사이트 안내"><a href="about.html">소개</a><a href="contact.html">연락처</a><a href="privacy.html">개인정보처리방침</a></nav>
+  <div>© 2026 ClearCalc Lab · 본 계산기는 참고용이며 실제 청구액과 다를 수 있습니다.</div>
+</footer>
 </div>
 
 <script>
